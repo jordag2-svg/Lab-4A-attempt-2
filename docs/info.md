@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+The project works by like doing somehitng.
 
 ## How to test
 
-Explain how to use your project
+It like test am like something else.
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+this soi smothing like yahbf
